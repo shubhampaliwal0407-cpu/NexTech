@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #060b14, #f1f5f9, #060b14);
+    color: #0f172a;
+}
+
+header {
+    background: rgba(255, 255, 255, 0.72);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+    display: flex;
+    justify-content: space-between;
+    height: 70px;
+    margin: 25px;
+    border-radius: 30px;
+}
+
+.brand {
+    margin-top: 16px;
+    margin-left: 25px;
+    color: #0066ff;
+    letter-spacing: 1px;
+}
+
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(42, 48, 56);
+    padding: 10px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #0066ff;
+}
+
+.icons {
+    margin-top: 21px;
+    margin-right: 20px;
+}
+
+.icons a {
+    text-decoration: none;
+    padding: 8px;
+}
+
+.hero-box {
+    width: 1100px;
+    margin: 40px auto;
+    background-color: #0d1117;
+    color: white;
+    border-radius: 35px;
+    padding: 40px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-text {
+    width: 52%;
+}
+
+.hero-text h4 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.hero-text h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #0066ff;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #004ecc;
+}
+
+.hero-img img {
+    width: 400px;
+    border-radius: 20px;
+}
+
+.models-section {
+    width: 1160px;
+    margin: 50px auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.section-sub {
+    text-align: center;
+    font-size: 16px;
+    color: #475569;
+    margin-bottom: 30px;
+}
+
+.card-row {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.laptop-card {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 22px;
+    width: 320px;
+    padding: 24px;
+    text-align: center;
+}
+
+.laptop-card:hover {
+    border-color: #0066ff;
+}
+
+.laptop-card img {
+    width: 240px;
+    height: 170px;
+    object-fit: contain;
+}
+
+.laptop-card h3 {
+    margin: 14px 0 8px;
+    color: #0f172a;
+}
+
+.laptop-card p {
+    font-size: 14px;
+    color: #475569;
+}
+
+.price {
+    font-size: 18px !important;
+    font-weight: bold;
+    color: #0066ff !important;
+    margin: 14px 0;
+}
+
+.card-btn {
+    display: inline-block;
+    background-color: #0066ff;
+    color: white;
+    padding: 9px 20px;
+    text-decoration: none;
+    border-radius: 18px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.card-btn:hover {
+    background-color: #004ecc;
+}
+
+.table-section {
+    width: 1100px;
+    margin: 50px auto 70px;
+    background-color: #ffffff;
+    padding: 35px 40px;
+    border-radius: 28px;
+    border: 1px solid #cbd5e1;
+}
+
+.table-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.spec-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.spec-table th, .spec-table td {
+    border: 1px solid #cbd5e1;
+    padding: 13px;
+    text-align: left;
+}
+
+.spec-table th {
+    background-color: #0d1117;
+    color: #38bdf8;
+}
+
+.spec-table tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.footer {
+    background: #181818;
+    color: #9a9a9a;
+}
+
+.footerinner {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 60px 32px 32px;
+}
+
+.footercols {
+    display: flex;
+    justify-content: space-between;
+}
+
+.col {
+    width: 22%;
+}
+
+.col h4 {
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.col ul {
+    list-style: none;
+}
+
+.col ul li {
+    margin-bottom: 14px;
+}
+
+.col ul a {
+    font-size: 15px;
+    color: #9a9a9a;
+    text-decoration: none;
+}
+
+.col ul a:hover {
+    color: #ffffff;
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.footer-left a {
+    color: #9a9a9a;
+    text-decoration: none;
+    margin-left: 20px;
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220">
+  <rect width="300" height="220" fill="#ffffff"/>
+  <ellipse cx="165" cy="180" rx="90" ry="10" fill="#e2e8f0"/>
+  <path d="M40 120 C65 120, 75 120, 95 120" stroke="#334155" stroke-width="7" stroke-linecap="round"/>
+  <rect x="20" y="109" width="24" height="22" rx="4" fill="#64748b"/>
+  <rect x="95" y="85" width="170" height="70" rx="10" fill="#475569" stroke="#1e293b" stroke-width="2"/>
+  <rect x="112" y="108" width="22" height="14" rx="2" fill="#0f172a"/>
+  <rect x="144" y="108" width="22" height="14" rx="2" fill="#0f172a"/>
+  <rect x="176" y="108" width="28" height="14" rx="2" fill="#0f172a"/>
+  <rect x="214" y="110" width="32" height="10" rx="3" fill="#38bdf8"/>
+  <text x="180" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#f8fafc">7-IN-1 USB-C HUB</text>
+</svg>
