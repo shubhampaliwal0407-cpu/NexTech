@@ -1,6 +1,7 @@
 *{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 body {
   margin: 0;
@@ -11,101 +12,125 @@ body {
 
 header{
     position: sticky;
-    top: 0;
+    top: 12px;
     z-index: 100;
     background: rgba(255, 255, 255, 0.55);
     backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
     border-bottom: 1px solid rgba(255, 255, 255, 0.4);
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
     display: flex;
     justify-content: space-between;
-    height: 70px;
-    margin: 25px;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    min-height: 70px;
+    padding: 12px 24px;
+    margin: 20px auto;
+    width: calc(100% - 40px);
+    max-width: 1320px;
     border-radius: 30px;
 }
 .brand{
-    margin-top: 16px;
-    margin-left: 25px;
     color: #0066ff;
     letter-spacing: 1px;
 }
+.brand h1{
+    font-size: clamp(1.3rem, 2.2vw, 1.8rem);
+}
 nav{
-    margin-top: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 10px;
 }
 nav a{
     text-decoration: none;
     color: rgb(42, 48, 56);
-    padding: 10px;
+    padding: 8px 10px;
     font-weight: 600;
+    font-size: 0.96rem;
+    transition: color .2s ease;
 }
 .icons{
-    margin-top: 21px;
-    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
 }
 .icons a{
     text-decoration: none;
-    padding: 8px;
+    padding: 6px;
 }
 nav a:hover{
     color: #0066ff;
-    font-size: 17px;
 }
 
 .hero-banner{
     margin: 0 auto;
-    width: 1150px;
-    height: 500px;
+    width: calc(100% - 40px);
+    max-width: 1150px;
+    min-height: 480px;
+    padding: 40px 50px;
+    gap: 32px;
     border-radius: 40px;
     background: white;
     border-bottom: 1px solid rgba(255, 255, 255, 0.4);
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
     display: flex;
     justify-content: space-between;
+    align-items: center;
     overflow: hidden;
 }
 .h1{
-    align-self: center;
-    margin-bottom: 60px;
-    margin-left: 55px;
+    flex: 1;
+    min-width: 260px;
 }
 .h1 h1{
-    margin-top: 50px;
-    font-size: 3rem;
+    font-size: clamp(2rem, 4vw, 3rem);
     color: #0066ff;
     text-shadow: 0 3px 6px rgba(0, 30, 80, 0.22),
                0 10px 22px rgba(0, 30, 80, 0.12);
 }
 .h1 button{
-    margin-top: 50px;
+    margin-top: 36px;
     padding: 12px 24px;
     color: white;
     background-color: #0066ff;
     border: none;
     border-radius: 20px;
-    font-size: 1.15rem;
+    font-size: 1.1rem;
     cursor: pointer;
+    transition: background-color .2s ease;
 }
 .h1 button:hover{
     background-color: #004ecc;
 }
+.hero-banner > div:last-child{
+    flex: 1;
+    text-align: center;
+}
 .hero-banner img{
-    width: 520px;
-    height: 390px;
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    max-height: 380px;
     object-fit: contain;
-    margin-right: 50px;
-    margin-top: 20px;
     filter: drop-shadow(0 20px 28px rgba(0, 35, 80, 0.22));
 }
 .hero-banner h3{
-    margin-left: 380px;
     margin-top: 10px;
     color: #334155;
+    text-align: right;
 }
 
-.showcase-dark{
-    margin: 0 auto;
-    width: 1150px;
-    height: 500px;
+.showcase-dark,
+.showcase-dark-alt{
+    margin: 45px auto 0;
+    width: calc(100% - 40px);
+    max-width: 1150px;
+    min-height: 460px;
+    padding: 40px 50px;
+    gap: 32px;
     border-radius: 40px;
     background: #0d1117;
     border-bottom: 1px solid rgba(255, 255, 255, 0.2);
@@ -113,123 +138,33 @@ nav a:hover{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-top: 50px;
     overflow: hidden;
 }
-.showcase-dark div{
-    margin-left: 55px;
-}
-.showcase-dark h4{
-    color: #38bdf8;
-    margin-bottom: 10px;
-}
-.showcase-dark h1{
-    color: white;
-    font-size: 2.6rem;
-    margin-bottom: 15px;
-    text-shadow: 0 3px 6px rgba(0, 0, 0, 0.4);
-}
-.showcase-dark p{
-    color: #cbd5e1;
-    line-height: 1.6;
-}
-.showcase-dark button{
-    margin-top: 30px;
-    padding: 12px 22px;
-    color: white;
-    background-color: #0066ff;
-    border: none;
-    border-radius: 20px;
-    font-size: 1rem;
-    cursor: pointer;
-}
-.showcase-dark img{
-    width: 460px;
-    height: 420px;
-    object-fit: contain;
-    margin-right: 45px;
-    border-radius: 24px;
-    filter: drop-shadow(0 20px 28px rgba(0, 102, 255, 0.22));
-}
-
-.showcase-light{
-    margin: 0 auto;
-    width: 1150px;
-    height: 450px;
-    border-radius: 40px;
-    background: white;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-top: 50px;
-    overflow: hidden;
-}
-.showcase-light div{
-    margin-right: 110px;
-}
-.showcase-light img{
-    width: 430px;
-    height: 380px;
-    object-fit: contain;
-    margin-left: 45px;
-    filter: drop-shadow(0 20px 28px rgba(0, 40, 80, 0.18));
-}
-.showcase-light h4{
-    color: #0066ff;
-    margin-bottom: 10px;
-}
-.showcase-light h1{
-    color: #0f172a;
-    font-size: 2.6rem;
-    margin-bottom: 15px;
-}
-.showcase-light p{
-    color: #334155;
-    line-height: 1.6;
-}
-.showcase-light button{
-    margin-top: 30px;
-    padding: 10px 22px;
-    color: #0f172a;
-    background-color: transparent;
-    border: #0f172a 2px solid;
-    border-radius: 20px;
-    font-size: 1rem;
-    cursor: pointer;
-}
-
-.showcase-dark-alt{
-    margin: 0 auto;
-    width: 1150px;
-    height: 500px;
-    border-radius: 40px;
-    background: #0d1117;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-top: 50px;
-    overflow: hidden;
-}
+.showcase-dark div,
 .showcase-dark-alt div{
-    margin-left: 55px;
+    flex: 1;
+    min-width: 260px;
 }
+.showcase-dark h4,
 .showcase-dark-alt h4{
     color: #38bdf8;
     margin-bottom: 10px;
 }
+.showcase-dark h1,
 .showcase-dark-alt h1{
     color: white;
-    font-size: 2.6rem;
+    font-size: clamp(1.85rem, 3.2vw, 2.6rem);
     margin-bottom: 15px;
+    text-shadow: 0 3px 6px rgba(0, 0, 0, 0.4);
 }
+.showcase-dark p,
 .showcase-dark-alt p{
     color: #cbd5e1;
     line-height: 1.6;
 }
+.showcase-dark button,
 .showcase-dark-alt button{
-    margin-top: 30px;
+    margin-top: 28px;
     padding: 12px 22px;
     color: white;
     background-color: #0066ff;
@@ -237,54 +172,72 @@ nav a:hover{
     border-radius: 20px;
     font-size: 1rem;
     cursor: pointer;
+    transition: background-color .2s ease;
 }
+.showcase-dark button:hover,
+.showcase-dark-alt button:hover{
+    background-color: #004ecc;
+}
+.showcase-dark img,
 .showcase-dark-alt img{
-    width: 480px;
-    height: 400px;
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+    max-height: 390px;
     object-fit: contain;
-    margin-right: 45px;
     border-radius: 24px;
-    filter: drop-shadow(0 20px 28px rgba(0, 102, 255, 0.25));
+    filter: drop-shadow(0 20px 28px rgba(0, 102, 255, 0.22));
 }
 
+.showcase-light,
 .showcase-light-alt{
-    margin: 0 auto;
-    width: 1150px;
-    height: 450px;
+    margin: 45px auto 0;
+    width: calc(100% - 40px);
+    max-width: 1150px;
+    min-height: 440px;
+    padding: 40px 50px;
+    gap: 36px;
     border-radius: 40px;
     background: white;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-top: 50px;
     overflow: hidden;
 }
+.showcase-light div,
 .showcase-light-alt div{
-    margin-right: 120px;
+    flex: 1;
+    min-width: 260px;
 }
+.showcase-light img,
 .showcase-light-alt img{
-    width: 450px;
-    height: 360px;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    max-height: 370px;
     object-fit: contain;
-    margin-left: 40px;
     filter: drop-shadow(0 20px 28px rgba(0, 40, 80, 0.18));
 }
+.showcase-light h4,
 .showcase-light-alt h4{
     color: #0066ff;
     margin-bottom: 10px;
 }
+.showcase-light h1,
 .showcase-light-alt h1{
     color: #0f172a;
-    font-size: 2.6rem;
+    font-size: clamp(1.85rem, 3.2vw, 2.6rem);
     margin-bottom: 15px;
 }
+.showcase-light p,
 .showcase-light-alt p{
     color: #334155;
     line-height: 1.6;
 }
+.showcase-light button,
 .showcase-light-alt button{
-    margin-top: 30px;
+    margin-top: 28px;
     padding: 10px 22px;
     color: #0f172a;
     background-color: transparent;
@@ -292,21 +245,28 @@ nav a:hover{
     border-radius: 20px;
     font-size: 1rem;
     cursor: pointer;
+    transition: background-color .2s ease, color .2s ease;
+}
+.showcase-light button:hover,
+.showcase-light-alt button:hover{
+    background-color: #0f172a;
+    color: white;
 }
 
 .fs{
     text-align: center;
+    padding: 0 20px;
 }
 .fs h1{
     margin-top: 65px;
-    font-size: 3rem;
+    font-size: clamp(2rem, 3.8vw, 3rem);
     color: #0f172a;
     text-shadow: 0 3px 6px rgba(0, 30, 60, 0.15);
 }
 .fs p{
     margin-top: 14px;
-    font-size: 1.35rem;
-    color: rgba(15, 23, 42, 0.65);
+    font-size: clamp(1rem, 1.5vw, 1.3rem);
+    color: rgba(15, 23, 42, 0.68);
 }
 
 .products{
@@ -329,6 +289,7 @@ nav a:hover{
   display: flex;
   flex-direction: column;
   backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
   box-shadow:
     0 12px 30px rgba(0,25,60,0.10),
     inset 0 1.5px 0 rgba(255,255,255,0.9),
@@ -382,6 +343,7 @@ nav a:hover{
   margin-top: 22px;
   display: flex;
   gap: 24px;
+  flex-wrap: wrap;
 }
 
 .actions a{
@@ -454,7 +416,8 @@ nav a:hover{
 .footer-left{
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 20px;
+  flex-wrap: wrap;
 }
 
 .lang{
@@ -484,4 +447,75 @@ nav a:hover{
 .copyright{
   font-size: .86rem;
   color: #8a8a8a;
+}
+
+/* Tablet & Minimized Window */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hero-banner,
+  .showcase-dark,
+  .showcase-light,
+  .showcase-dark-alt,
+  .showcase-light-alt {
+    padding: 32px;
+    border-radius: 30px;
+    min-height: auto;
+  }
+  .footercols {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+  header {
+    width: calc(100% - 24px);
+    margin: 12px auto;
+    padding: 12px 16px;
+    border-radius: 22px;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+    padding-top: 6px;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+  }
+  nav a {
+    padding: 6px 8px;
+    font-size: 0.9rem;
+  }
+  .hero-banner,
+  .showcase-dark,
+  .showcase-light,
+  .showcase-dark-alt,
+  .showcase-light-alt {
+    flex-direction: column;
+    text-align: center;
+    width: calc(100% - 24px);
+    padding: 28px 20px;
+    border-radius: 24px;
+    margin-top: 24px;
+  }
+  .hero-banner h3 {
+    text-align: center;
+  }
+  .showcase-light img,
+  .showcase-light-alt img {
+    order: 2;
+  }
+  .products {
+    padding: 32px 14px 56px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .footerinner {
+    padding: 48px 20px 28px;
+  }
+  .footercols {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
 }

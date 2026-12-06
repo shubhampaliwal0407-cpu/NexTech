@@ -1,6 +1,7 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {
@@ -14,51 +15,64 @@ header {
     border-bottom: 1px solid rgba(255, 255, 255, 0.4);
     display: flex;
     justify-content: space-between;
-    height: 70px;
-    margin: 25px;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    min-height: 70px;
+    padding: 12px 24px;
+    margin: 20px auto;
+    width: calc(100% - 40px);
+    max-width: 1320px;
     border-radius: 30px;
 }
 
 .brand {
-    margin-top: 16px;
-    margin-left: 25px;
     color: #0066ff;
     letter-spacing: 1px;
 }
 
+.brand h1 {
+    font-size: 26px;
+}
+
 nav {
-    margin-top: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 10px;
 }
 
 nav a {
     text-decoration: none;
     color: rgb(42, 48, 56);
-    padding: 10px;
+    padding: 8px 10px;
     font-weight: 600;
 }
 
 .icons {
-    margin-top: 21px;
-    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
 }
 
 .icons a {
     text-decoration: none;
-    padding: 8px;
+    padding: 6px;
 }
 
 .main-box {
-    width: 900px;
-    margin: 35px auto 60px;
+    width: 92%;
+    max-width: 900px;
+    margin: 30px auto 55px;
     background-color: white;
     border: 1px solid #cbd5e1;
     border-radius: 25px;
-    padding: 30px;
+    padding: 28px;
 }
 
 .main-box h2 {
     color: #0066ff;
-    font-size: 30px;
+    font-size: 28px;
     margin-bottom: 10px;
 }
 
@@ -85,6 +99,8 @@ hr {
 }
 
 .item-box img {
+    max-width: 100%;
+    height: auto;
     border: 1px solid #cbd5e1;
     background-color: white;
     margin-top: 6px;
@@ -102,7 +118,9 @@ hr {
 }
 
 table {
+    width: 100%;
     margin-top: 12px;
+    border-collapse: collapse;
 }
 
 .footer {
@@ -113,16 +131,18 @@ table {
 .footerinner {
     max-width: 1320px;
     margin: 0 auto;
-    padding: 50px 32px 30px;
+    padding: 50px 28px 30px;
 }
 
 .footercols {
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 28px;
 }
 
 .col {
-    width: 22%;
+    flex: 1 1 180px;
 }
 
 .col h4 {
@@ -149,5 +169,34 @@ table {
     border-top: 1px solid rgba(255,255,255,0.1);
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
     font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    header {
+        width: calc(100% - 24px);
+        margin: 12px auto;
+        padding: 12px 16px;
+        border-radius: 22px;
+    }
+    nav {
+        order: 3;
+        width: 100%;
+        padding-top: 6px;
+        border-top: 1px solid rgba(0, 0, 0, 0.06);
+    }
+    nav a {
+        padding: 6px 8px;
+        font-size: 14px;
+    }
+    .main-box {
+        padding: 20px 16px;
+        border-radius: 20px;
+    }
+    th, td {
+        padding: 7px;
+        font-size: 13px;
+    }
 }
