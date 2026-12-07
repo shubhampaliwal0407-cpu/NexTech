@@ -15,8 +15,6 @@
       <stop offset="100%" stop-color="#020617"/>
     </radialGradient>
   </defs>
-  <rect width="400" height="320" fill="#ffffff"/>
-  <ellipse cx="200" cy="292" rx="70" ry="10" fill="#e2e8f0"/>
   <!-- Top & Bottom Straps -->
   <rect x="160" y="25" width="80" height="75" rx="14" fill="url(#strap)"/>
   <rect x="160" y="218" width="80" height="72" rx="14" fill="url(#strap)"/>

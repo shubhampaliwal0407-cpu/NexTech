@@ -50,7 +50,6 @@ nav a{
     padding: 8px 10px;
     font-weight: 600;
     font-size: 0.96rem;
-    transition: color .2s ease;
 }
 .icons{
     display: flex;
@@ -100,7 +99,6 @@ nav a:hover{
     border-radius: 20px;
     font-size: 1.1rem;
     cursor: pointer;
-    transition: background-color .2s ease;
 }
 .h1 button:hover{
     background-color: #004ecc;
@@ -172,7 +170,6 @@ nav a:hover{
     border-radius: 20px;
     font-size: 1rem;
     cursor: pointer;
-    transition: background-color .2s ease;
 }
 .showcase-dark button:hover,
 .showcase-dark-alt button:hover{
@@ -245,7 +242,6 @@ nav a:hover{
     border-radius: 20px;
     font-size: 1rem;
     cursor: pointer;
-    transition: background-color .2s ease, color .2s ease;
 }
 .showcase-light button:hover,
 .showcase-light-alt button:hover{
@@ -290,20 +286,12 @@ nav a:hover{
   flex-direction: column;
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  box-shadow:
-    0 12px 30px rgba(0,25,60,0.10),
-    inset 0 1.5px 0 rgba(255,255,255,0.9),
-    inset 0 0 22px rgba(255,255,255,0.25);
-  transition: transform .3s ease, box-shadow .3s ease;
+  box-shadow: 0 12px 30px rgba(0,25,60,0.10);
 }
 
 .card:hover{
   transform: translateY(-6px);
-  background: rgba(255,255,255,0.78);
-  box-shadow:
-    0 24px 48px rgba(0,35,80,0.16),
-    inset 0 1.5px 0 rgba(255,255,255,0.95),
-    inset 0 0 26px rgba(255,255,255,0.35);
+  box-shadow: 0 20px 36px rgba(0,25,60,0.20);
 }
 
 .media{
@@ -312,7 +300,7 @@ nav a:hover{
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #ffffff;
+  background: transparent;
 }
 
 .media img{
@@ -351,7 +339,6 @@ nav a:hover{
   font-weight: 600;
   color: #0066ff;
   text-decoration: none;
-  transition: color .2s ease;
 }
 .actions a:hover{
   color: #0044bb;
@@ -395,7 +382,6 @@ nav a:hover{
   font-size: .95rem;
   color: #9a9a9a;
   text-decoration: none;
-  transition: color .2s ease;
 }
 
 .col ul a:hover{
@@ -437,7 +423,6 @@ nav a:hover{
   font-size: .9rem;
   color: #9a9a9a;
   text-decoration: none;
-  transition: color .2s ease;
 }
 
 .footer-left a:hover{

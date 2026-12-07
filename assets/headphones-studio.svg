@@ -14,8 +14,6 @@
       <stop offset="100%" stop-color="#090d16"/>
     </radialGradient>
   </defs>
-  <rect width="400" height="320" fill="#ffffff"/>
-  <ellipse cx="200" cy="285" rx="95" ry="12" fill="#e2e8f0"/>
   <!-- Headband -->
   <path d="M98 185 C98 70, 302 70, 302 185" fill="none" stroke="url(#band)" stroke-width="22" stroke-linecap="round"/>
   <path d="M112 175 C112 88, 288 88, 288 175" fill="none" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/>
